@@ -1,0 +1,20 @@
+{
+  "node": "N8nDevApideckVault",
+  "nodeVersion": "1.0",
+  "codexVersion": "1.0",
+  "categories": [
+    "Development"
+  ],
+  "resources": {
+    "primaryDocumentation": [
+      {
+        "url": "https://github.com/n8n-code/n8n-nodes-apideck-vault"
+      }
+    ],
+    "credentialDocumentation": [
+      {
+        "url": "https://github.com/n8n-code/n8n-nodes-apideck-vault?tab=readme-ov-file#credentials"
+      }
+    ]
+  }
+}
