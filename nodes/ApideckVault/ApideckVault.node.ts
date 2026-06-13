@@ -5,32 +5,32 @@ import { consumersDescription } from './resources/consumers';
 import { logsDescription } from './resources/logs';
 
 export class ApideckVault implements INodeType {
-	description: INodeTypeDescription = {
-		displayName: 'Apideck Vault',
-		name: 'N8nDevApideckVault',
-		icon: { light: 'file:./apideck-vault.png', dark: 'file:./apideck-vault.dark.png' },
-		group: ['input'],
-		version: 1,
-		subtitle: '={{\$parameter["operation"] + ": " + \$parameter["resource"]}}',
-		description: 'Vault API documentation.',
-		defaults: { name: 'Apideck Vault' },
-		usableAsTool: true,
-		inputs: [NodeConnectionTypes.Main],
-		outputs: [NodeConnectionTypes.Main],
-		credentials: [
-			{
-				name: 'N8nDevApideckVaultApi',
-				required: true,
-			},
-		],
-		requestDefaults: {
-			baseURL: '={{\$credentials.url}}',
-			headers: {
-				Accept: 'application/json',
-				'Content-Type': 'application/json',
-			},
-		},
-		properties: [
+        description: INodeTypeDescription = {
+                displayName: 'Apideck Vault',
+                name: 'N8nDevApideckVault',
+                icon: { light: 'file:./apideck-vault.png', dark: 'file:./apideck-vault.dark.png' },
+                group: ['input'],
+                version: 1,
+                subtitle: '={{\$parameter["operation"] + ": " + \$parameter["resource"]}}',
+                description: 'Vault API documentation.',
+                defaults: { name: 'Apideck Vault' },
+                usableAsTool: true,
+                inputs: [NodeConnectionTypes.Main],
+                outputs: [NodeConnectionTypes.Main],
+                credentials: [
+                        {
+                                name: 'N8nDevApideckVaultApi',
+                                required: true,
+                        },
+                ],
+                requestDefaults: {
+                        baseURL: '={{\$credentials.url}}',
+                        headers: {
+                                Accept: 'application/json',
+                                'Content-Type': 'application/json',
+                        },
+                },
+                properties: [
 		{
 			"displayName": "Resource",
 			"name": "resource",
@@ -64,6 +64,6 @@ export class ApideckVault implements INodeType {
 		...connectionsDescription,
 		...consumersDescription,
 		...logsDescription
-		],
-	};
+                ],
+        };
 }
